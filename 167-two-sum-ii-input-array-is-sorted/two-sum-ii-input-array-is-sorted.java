@@ -4,7 +4,7 @@ class Solution {
         int n=numbers.length;
         int f=0;
         int l=n-1;
-        for(int i=0;i<n-1;i++)
+        while(f<l)
         {
             if(numbers[f]+numbers[l]>target)
             {
